@@ -22,13 +22,13 @@ IBL | TEMA | DESCRIÇÃO | Tipo
 13 | Funcionário | Como funcionário, eu preciso preencher um formulário para criar um cartão de turma. | Funcional
 14 | Funcionário | Como funcionário, eu gostaria de ver cancelar minhas turmas para que eu possa ter mais controle das turmas. | Funcional
 15 | Funcionário | Como funcionário, eu gostaria de cancelar as reservas dos alunos para que eu possa priorizar os que mais precisam dos computadores. | Funcional
-16 | Disponibilidade | O sistema deve estar disponível para os usuários das 7h às 22h, de segunda à sexta-feira e aos sábados, das 7h às 12h. | Nãofuncional(produto)
-17 | Operacional | Usuários do sistema devem se autenticar com seus e-mails institucionais do Instituto Federal. | Nãofuncional(produto)
-18 | Implementação | O sistema deve ser desenvolvido nas linguagens TypeScript, HTML, CSS e JavaScript. | Nãofuncional(produto)
-19 | Segurança | somente membros do Instituto Federal do Piauí podem acessar o site | Nãofuncional(organizacional)
-20 | Escalabilidade | O sistema deve suportar até 1500 usuários | Nãofuncional(organizacional)
-21 | adaptabilidade | O sistema deve funcionar em computadores e celulares | Nãofuncional(externo)
-22 | ético | Devem ser coletadas do usuário somente as informações necessárias para o funcionamento do site. | Nãofuncional(externo)
+16 | Disponibilidade | O sistema deve estar disponível para os usuários das 7h às 22h, de segunda à sexta-feira e aos sábados, das 7h às 12h. | Não funcional (produto)
+17 | Operacional | Usuários do sistema devem se autenticar com seus e-mails institucionais do Instituto Federal. | Não funcional (produto)
+18 | Implementação | O sistema deve ser desenvolvido nas linguagens TypeScript, HTML, CSS e JavaScript. | Não funcional (produto)
+19 | Segurança | somente membros do Instituto Federal do Piauí podem acessar o site | Não funcional (organizacional)
+20 | Escalabilidade | O sistema deve suportar até 1500 usuários | Não funcional (organizacional)
+21 | adaptabilidade | O sistema deve funcionar em computadores e celulares | Não funcional (externo)
+22 | ético | Devem ser coletadas do usuário somente as informações necessárias para o funcionamento do site. | Não funcional (externo)
 
 
 </div><br /></b><!--EndFragment-->
